@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Rastreadores de IA bienvenidos
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://fran050674.github.io/sitemap.xml
