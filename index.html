@@ -5,110 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Francisco Javier | Visibilidad en IA (GEO), NotebookLM y Automatización</title>
   <meta name="description" content="Consultor digital en España. Especialista en Visibilidad en Buscadores de IA (GEO), archivos llms.txt, asistentes privados en NotebookLM y automatización con n8n y Odoo.">
-  <style>
-    :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --primary: #0284c7;
-      --primary-dark: #0369a1;
-      --accent: #ea580c;
-      --border: #e2e8f0;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      padding: 2rem 1rem;
-    }
-    .container { max-width: 860px; margin: 0 auto; }
-    header {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 2rem;
-      display: flex;
-      align-items: center;
-      gap: 1.75rem;
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
-      margin-bottom: 2rem;
-    }
-    header img {
-      width: 115px;
-      height: 115px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 3px solid var(--primary);
-      flex-shrink: 0;
-    }
-    h1 { font-size: 1.75rem; margin-bottom: 0.35rem; }
-    .subtitle { color: var(--primary-dark); font-weight: 600; font-size: 1.05rem; margin-bottom: 0.75rem; }
-    .bio { color: var(--muted); font-size: 0.98rem; }
-    h2 { font-size: 1.3rem; margin: 1.75rem 0 1rem; color: var(--text); }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 1.5rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
-    }
-    .tag {
-      display: inline-block;
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      padding: 0.25rem 0.6rem;
-      border-radius: 6px;
-      margin-bottom: 0.75rem;
-      width: fit-content;
-    }
-    .tag-blue { background: #e0f2fe; color: #0369a1; }
-    .tag-orange { background: #ffedd5; color: #c2410c; }
-    .tag-gray { background: #f1f5f9; color: #334155; }
-    .card h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
-    .card p { color: var(--muted); font-size: 0.94rem; margin-bottom: 1.25rem; }
-    .btn {
-      display: inline-block;
-      text-align: center;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.92rem;
-      padding: 0.65rem 1rem;
-      border-radius: 8px;
-      background: var(--primary);
-      color: #fff;
-      transition: background 0.2s;
-    }
-    .btn:hover { background: var(--primary-dark); }
-    .btn-orange { background: var(--accent); }
-    .btn-orange:hover { background: #c2410c; }
-    .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
-    .btn-outline:hover { background: #f1f5f9; }
-    footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-      margin-top: 3rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid var(--border);
-    }
-    footer a { color: var(--primary-dark); text-decoration: none; }
-    @media (max-width: 600px) {
-      header { flex-direction: column; text-align: center; }
-    }
-  </style>
+  <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
   <div class="container">
     <header>
-      <img src="foto.jpg" alt="Francisco Javier - Especialista en IA y Automatización">
+      <img src="img/foto.jpg" alt="Francisco Javier - Especialista en IA y Automatización">
       <div>
         <h1>Francisco Javier</h1>
         <div class="subtitle">Visibilidad en IA (GEO) · NotebookLM · Automatización (n8n y Odoo)</div>
@@ -119,48 +21,60 @@
     <h2>Servicios Disponibles</h2>
     <div class="grid">
       <div class="card">
-        <div>
-          <span class="tag tag-blue">Visibilidad en IA</span>
-          <h3>Auditoría GEO y archivo llms.txt</h3>
-          <p>Analizo cómo aparece tu negocio en ChatGPT, Gemini y Perplexity frente a tu competencia y preparo tu web para que las IAs te recomienden con precisión.</p>
+        <img class="card-thumb" src="img/auditoriageollms.jpg" alt="Auditoría GEO y archivo llms.txt">
+        <div class="card-body">
+          <div>
+            <span class="tag tag-blue">Visibilidad en IA</span>
+            <h3>Auditoría GEO y archivo llms.txt</h3>
+            <p>Analizo cómo aparece tu negocio en ChatGPT, Gemini y Perplexity frente a tu competencia y preparo tu web para que las IAs te recomienden con precisión.</p>
+          </div>
+          <a class="btn" href="https://fiverr.com/franandgo" target="_blank" rel="noopener">Ver servicio en Fiverr</a>
         </div>
-        <a class="btn" href="https://fiverr.com/franandgo" target="_blank" rel="noopener">Ver servicio en Fiverr</a>
       </div>
 
       <div class="card">
-        <div>
-          <span class="tag tag-orange">Gestión de Conocimiento</span>
-          <h3>Cuadernos Privados en NotebookLM</h3>
-          <p>Organizo tus PDFs, temarios o manuales internos en asistentes inteligentes privados listos para consultar sin errores y ahorrar horas de estudio o gestión.</p>
+        <img class="card-thumb" src="img/apuntesnotebookLM.jpg" alt="Cuadernos Privados en NotebookLM">
+        <div class="card-body">
+          <div>
+            <span class="tag tag-orange">Gestión de Conocimiento</span>
+            <h3>Cuadernos Privados en NotebookLM</h3>
+            <p>Organizo tus PDFs, temarios o manuales internos en asistentes inteligentes privados listos para consultar sin errores y ahorrar horas de estudio o gestión.</p>
+          </div>
+          <a class="btn btn-orange" href="https://fiverr.com/franandgo" target="_blank" rel="noopener">Ver servicio en Fiverr</a>
         </div>
-        <a class="btn btn-orange" href="https://fiverr.com/franandgo" target="_blank" rel="noopener">Ver servicio en Fiverr</a>
       </div>
     </div>
 
     <h2>Laboratorio Técnico y Proyectos</h2>
     <div class="grid">
       <div class="card">
-        <div>
-          <span class="tag tag-gray">En desarrollo · GitHub</span>
-          <h3>Flujos de Automatización con n8n</h3>
-          <p>Integraciones entre formularios, correos, APIs e Inteligencia Artificial para eliminar tareas repetitivas en empresas.</p>
+        <div class="card-body">
+          <div>
+            <span class="tag tag-gray">En desarrollo · GitHub</span>
+            <h3>Flujos de Automatización con n8n</h3>
+            <p>Integraciones entre formularios, correos, APIs e Inteligencia Artificial para eliminar tareas repetitivas en empresas.</p>
+          </div>
+          <a class="btn btn-outline" href="https://github.com/fran050674" target="_blank" rel="noopener">Ver perfil en GitHub</a>
         </div>
-        <a class="btn btn-outline" href="https://github.com/fran050674" target="_blank" rel="noopener">Ver perfil en GitHub</a>
       </div>
 
       <div class="card">
-        <div>
-          <span class="tag tag-gray">En desarrollo · GitHub</span>
-          <h3>Soluciones y Conectores Odoo</h3>
-          <p>Estructuración de procesos empresariales (CRM, Ventas, Facturación) y conexión con flujos automatizados.</p>
+        <div class="card-body">
+          <div>
+            <span class="tag tag-gray">En desarrollo · GitHub</span>
+            <h3>Soluciones y Conectores Odoo</h3>
+            <p>Estructuración de procesos empresariales (CRM, Ventas, Facturación) y conexión con flujos automatizados.</p>
+          </div>
+          <a class="btn btn-outline" href="https://github.com/fran050674" target="_blank" rel="noopener">Ver perfil en GitHub</a>
         </div>
-        <a class="btn btn-outline" href="https://github.com/fran050674" target="_blank" rel="noopener">Ver perfil en GitHub</a>
       </div>
     </div>
 
     <footer>
-      <p>España · Comunicación clara en español · Archivo técnico para IAs: <a href="/llms.txt">llms.txt</a></p>
+      <p>&copy; <span id="current-year"></span> Francisco Javier · España · Archivo técnico para IAs: <a href="/llms.txt">llms.txt</a></p>
     </footer>
   </div>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
